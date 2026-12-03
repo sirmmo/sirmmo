@@ -1,6 +1,7 @@
 # Marco Montanari - Software Architect
 
 ## 🔗 Links
+- https://www.ingmmo.com
 - https://medium.com/sirmmo
 - https://blog.openhistorymap.org
 
@@ -14,6 +15,9 @@
 - GaiaWorldModel - https://gaiawm.github.io
 - Flowly - https://www.flowly.net (https://github.com/flowly-org/) [full open self hostable ai-assisted trello/Asana]
 - Markette - https://www.markette.org (https://github.com/markette-org) [full open self hostable ai-assisted mixpost clone]
+
+## 💻 Projects
+- https://www.ingmmo.com/projects
 
 ## 📫 How to reach me: 
 - marco.montanari@gmail.com is the best way
